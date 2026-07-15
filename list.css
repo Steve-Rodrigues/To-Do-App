@@ -1,0 +1,75 @@
+ul{
+    list-style: none;
+    padding:0;
+    
+}
+li{
+    border:1px solid black;
+    padding: 15px;
+    font: 500 25px monospace;
+    width: 250px;
+    position:relative;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    margin: 10px;
+}
+.btns{
+    display: flex;
+    gap: 5px;
+}
+button{
+    width: 35px;
+    height: 35px;
+    background: white;
+    border-radius: 10px;
+    font:800 20px monospaace;
+}
+button.add-btn{
+    color: green;
+    border: 2px solid green;
+}
+button.check-btn{
+    color: rgb(205, 205, 29);
+    border: 2px solid rgb(181, 181, 35);
+}
+button.delete-btn{
+    color: red;
+    border: 2px solid red;
+}
+div.task-container{
+    border: 1px solid black;
+    width: 250px;
+    padding: 12px;
+    border-radius: 10px;
+    background: white;
+}
+.task-container input{border-radius: 10px;padding: 5px;}
+.everything{display:flex;flex-direction: column;align-items: center;margin-top: 30%;}
+body{
+    background: url(./coffee.jpg) center / cover no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+li.checked::before{
+    animation-name: line;
+    content:'';
+    position: absolute;
+    top:50%;
+    left:2px;
+    width:150px;
+    background: black;
+    height:2px;
+    animation-duration: 0.3s;
+    animation-fill-mode:forwards ;
+    animation-timing-function: ease-out;
+}
+@keyframes line{
+    from{
+        width:0;
+    }
+    to{
+        width: 150px;
+    }
+}

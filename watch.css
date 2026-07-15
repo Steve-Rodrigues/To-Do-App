@@ -1,0 +1,42 @@
+body{
+    background-image: url(./track.jpg);
+    background-size: cover;
+}
+
+div.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 2px solid black;
+    border-radius: 8px;
+    background: white;
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 300px auto;
+}
+div#timer{
+    font: 500 45px sans-serif;
+}
+div.buttons{
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+#startStopBtn,#resetBtn{
+    font: 300 35px sans-serif;
+}
+#startStopBtn{
+    background: rgb(83, 213, 83);
+    color: white;
+}
+#resetBtn{
+    background: rgb(109, 109, 221);
+    color: white;
+}
+#startStopBtn.running{
+    color:white;
+    background:red;
+}
